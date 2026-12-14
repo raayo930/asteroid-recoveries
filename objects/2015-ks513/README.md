@@ -22,6 +22,10 @@ Each frame covers about 8.5 arcseconds and is centered separately on the moving 
 
 A joint fit to all 20 positions gives an **RMS residual of 0.044 arcseconds per coordinate**. If confirmed, the six Subaru measurements would extend the observed arc from about 3 days to 1,357 days.
 
+![Provisional orbit of 2015 KS513 with the DECam and Subaru epochs marked](Orbit.png)
+
+The diagram shows the fitted path from above the north ecliptic pole. The cyan and orange markers show the modeled positions on 22 May 2015 and 4 February 2019, respectively. The solid cyan arc connects those dates. The dashed line continues the model for the rest of the revolution. The inner paths show the orbits of Earth and Mars for scale.
+
 | Orbital element | Provisional estimate |
 |---|---:|
 | Semimajor axis | 2.859 au |
@@ -70,6 +74,10 @@ This paper is based on data collected at the Subaru Telescope and retrieved from
 | 2019年2月4・5日 | すばる / Hyper Suprime-Cam（T09） | 候補6点 |
 
 20点に共通する軌道を求めたところ、観測位置と計算位置のずれは座標成分あたり **0.044秒角（RMS）** でした。6点が同じ小惑星の観測と確認されれば、観測期間は約3日から約1,357日に延びます。
+
+![2015 KS513の暫定軌道とDECam・すばるの観測時期における推定位置](Orbit.png)
+
+黄道面を北側から見た図です。水色の点は2015年5月22日、オレンジの点は2019年2月4日の推定位置です。水色の実線はこの2日を結ぶ計算上の軌道、破線はその先の軌道を示します。内側には比較のため地球と火星の軌道を描きました。
 
 | 軌道要素 | 今回の暫定値 |
 |---|---:|
